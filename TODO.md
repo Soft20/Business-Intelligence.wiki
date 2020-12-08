@@ -1,3 +1,4 @@
+- Rename files and directories
 - Separate readme to wiki pages
 - add wiki links to README
 - Add flask-server start script
