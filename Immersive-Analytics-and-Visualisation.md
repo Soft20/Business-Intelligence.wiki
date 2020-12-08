@@ -47,6 +47,10 @@ The diagram above visualize the use of the different social media platforms betw
 
 We have aggregated the usage of social media platforms to summarize the overall usage by year. With the new summarized data, we could create a three dimensional diagram in a virtual environment displaying the specific years on the x-axis, the social media growth on the y-axis and the depression growth on the z-axis.
 
+As shown below is a 3D model of the usage of Facebook as a social media platform and the growth of depression through the years of 2011 to 2019.
+
+![](3D.gif)
+
 ## Conclusion
 
 Because Business Intelligence methods keeps developing, 3D visualization will inevitably become more utilized in presentations, story telling and dashboards.  
