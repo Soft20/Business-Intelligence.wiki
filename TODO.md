@@ -1,0 +1,7 @@
+- Separate readme to wiki pages
+- add wiki links to README
+- Add flask-server start script
+- add store points of how we startet our project
+- add text and conclusions on storyboard
+- add more data preprocessors
+- delete this ugly wiki page xD
