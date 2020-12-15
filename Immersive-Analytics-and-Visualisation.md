@@ -45,7 +45,7 @@ We have aggregated the usage of social media platforms to summarize the overall 
 
 As shown below is a 3D model of the usage of Facebook as a social media platform and the growth of depression through the years of 2011 to 2019.
 
-![](3D.gif)
+![](assets/3D.gif)
 
 ## Conclusion
 
