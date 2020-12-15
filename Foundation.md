@@ -11,7 +11,35 @@ _Week 43 - Introduction to Business Intelligence_
 
 ---
 
-### Case 1 | Corona
+### Case 1 | Social Media & The "Perfect Life"
+
+#### Context
+
+This case discuses how social media has an impact on how people perceives the "perfect life" standards as reality. Standards such as fancy cars and houses, expensive foods, beauty filters and more.
+
+#### Purpose
+
+The purpose with this case is to expose the reality behind the perfect life and the fact that the majority of influencers on social media only share the positive and beautified aspects of their life.
+
+#### Questions
+
+- Does the younger generation grow up with a wrong sense of reality based on social media?
+- Does social media contribute to the rise of health care issues?
+  - such as anorexia, bulimia, anxiety, etc.?
+- Does social media have an impact on loneliness?
+- Does photo editing contribute to an unrealistic view of reality?
+
+#### Hypothesis
+
+We believe social media can be intoxicating on multiple fronts in the perception of the perfect life. However the impact depends on how much you let it consume your everyday life.
+
+#### Related Sources
+
+- [Why Instagram Is the Worst Social Media for Mental Health, time.com](https://time.com/4793331/instagram-social-media-mental-health/)
+- [How Does Social Media Alter Our Perception of Reality?, grace.edu](https://www.grace.edu/social-media-vs-reality/)
+- [‘Like’ It or Not, Social Media’s Affecting Your Mental Health, mcleanhospital.org](https://www.mcleanhospital.org/news/it-or-not-social-medias-affecting-your-mental-health)
+
+### Case 2 | Corona
 
 #### Context
 
@@ -52,31 +80,3 @@ However the guidelines of masks in public areas such as fitness centers, restaur
 - [Undgå smitte på kontorarbejdspladser, sst.dk](https://www.sst.dk/-/media/Udgivelser/2020/Corona/Informationsmateriale/Nudging/21079_SST_Manual-kontor.ashx?la=da&hash=380F0671AD0CBCE48D8F50CD70B7145AAAFECC9E)
 
 ---
-
-### Case 2 | Social Media & The "Perfect Life"
-
-#### Context
-
-This case discuses how social media has an impact on how people perceives the "perfect life" standards as reality. Standards such as fancy cars and houses, expensive foods, beauty filters and more.
-
-#### Purpose
-
-The purpose with this case is to expose the reality behind the perfect life and the fact that the majority of influencers on social media only share the positive and beautified aspects of their life.
-
-#### Questions
-
-- Does the younger generation grow up with a wrong sense of reality based on social media?
-- Does social media contribute to the rise of health care issues?
-  - such as anorexia, bulimia, anxiety, etc.?
-- Does social media have an impact on loneliness?
-- Does photo editing contribute to an unrealistic view of reality?
-
-#### Hypothesis
-
-We believe social media can be intoxicating on multiple fronts in the perception of the perfect life. However the impact depends on how much you let it consume your everyday life.
-
-#### Related Sources
-
-- [Why Instagram Is the Worst Social Media for Mental Health, time.com](https://time.com/4793331/instagram-social-media-mental-health/)
-- [How Does Social Media Alter Our Perception of Reality?, grace.edu](https://www.grace.edu/social-media-vs-reality/)
-- [‘Like’ It or Not, Social Media’s Affecting Your Mental Health, mcleanhospital.org](https://www.mcleanhospital.org/news/it-or-not-social-medias-affecting-your-mental-health)
