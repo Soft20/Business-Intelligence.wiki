@@ -1,8 +1,4 @@
-## Group members
-
-Rasmus Hellsgaun  
-Stephan Djurhuus  
-Pernille Lørup
+### Assignment 4
 
 ## Objectives
 
@@ -39,11 +35,11 @@ As shown in the image above there is a significant difference between virtual re
 
 In relation to Tableau dashboards, VR and AR could be used as an alternative with multiple options to interact with the multiple features of the dashboard. More details could be applied due to the additional dimension and therefore extend the user's perception of the data.
 
-![social media graph](diagram.png)
+![social media graph](assets/diagram.png)
 
 The diagram above visualize the use of the different social media platforms between the years 2002 and 2019 compared to the increase of depression among adults during the same years.
 
-![aggregated data](diagram2.png)
+![aggregated data](assets/diagram2.png)
 
 We have aggregated the usage of social media platforms to summarize the overall usage by year. With the new summarized data, we could create a three dimensional diagram in a virtual environment displaying the specific years on the x-axis, the social media growth on the y-axis and the depression growth on the z-axis.
 
